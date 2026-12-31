@@ -40,9 +40,10 @@ footer{max-width:1400px;margin:0 auto;padding:0 18px 24px;color:#78839e;font-siz
 </aside>
 </main>
 <footer>Prototype note: this browser MVP uses webcam hand landmarks and synthesized plucked-string audio. For realistic acoustic tone, replace the synth voices with licensed guitar sample recordings. Camera video is processed locally in your browser.</footer>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
 <script type="module">
 import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
-import { Hands } from 'https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js';
+const Hands = window.Hands;
 const $=id=>document.getElementById(id);
 const video=$('video'), overlay=$('overlay'), ctx=overlay.getContext('2d');
 const chordNames=['C','G','D','A','E','Am','Em','Dm','F','Bm','Cmaj7','Dsus2'];
